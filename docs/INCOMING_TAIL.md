@@ -511,3 +511,8 @@ Status of Theorem 1: **PROVED ANALYTICALLY**. Status of Corollary 2:
 escape window uses the validated transversality theorem. The LC block-clock,
 gauge, and transverse-uniqueness lemmas received independent adversarial
 audits after the displayed repairs.
+
+**Addendum, December 22, 2026.** A review found three steps above that need repair: uniqueness
+and continuity at a fixed phase at infinity, the order-`B` tilt of the incoming axis in (4a),
+and compactness across binary collisions. The repairs are in Section 2a of
+[SQUARE_FAMILY.md](SQUARE_FAMILY.md). The statement of Theorem 1 is unchanged.

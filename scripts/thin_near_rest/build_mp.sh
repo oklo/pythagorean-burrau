@@ -1,0 +1,1 @@
+clang++ $(../capd-src/build-mp/bin/capd-config --cflags) -I/opt/homebrew/include -Wno-deprecated-literal-operator $1 -o $2 $(../capd-src/build-mp/bin/capd-config --libs) -L/opt/homebrew/lib -lmpfr -lgmp

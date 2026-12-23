@@ -22,6 +22,8 @@ The [working paper](../paper/main.pdf) is the primary interim product.
 | Point certificates (2026-09-07) | (7,24,25), (9,40,41), (36,77,85) in double precision; the classical (3,4,5), (5,12,13), (8,15,17), (12,35,37), (39,80,89) and eight thin triples down to u=1/14 in multiprecision; every primitive triple with hypotenuse below 90 except (28,45,53), (11,60,61), (16,63,65), (33,56,65), (48,55,73), (13,84,85); see [small triples](SMALL_TRIPLE_CERTIFICATES.md). |
 | Near-isosceles exclusion | An existential punctured one-sided real neighborhood; no effective cutoff is asserted. |
 | Thin-triangle windows | Infinitely many open windows and a positive-lower-density subset of `(4n²−1,4n,4n²+1)`, measured by `n`. |
+| Explicit square family (2026-12-22) | All but finitely many `(4m⁴−1,4m²,4m⁴+1)` with `8∤m` are nonperiodic ([record](SQUARE_FAMILY.md)). The threshold is not computed; AI-reviewed only. |
+| Periodic mass–side orbits near 90° (2026-12-22) | Two collision-free periodic orbits proved by interval arithmetic, angles about 92.1236° and 88.8040° ([record](THIN_PAIR_PROOF.md)). Neither triangle is right; no conclusion at 90° follows. |
 | Returning-region results | Uniform first-turn exclusion and local collision/escape structure; not classification of every later return. |
 | Exact collision sampling | Infinitely many *real* collision parameters, not known rational. |
 | Reversal structure of second brakes (2026-09-07) | No brake at or before the first syzygy for every real `u` (all masses); any later brake is a stutter at the `z`-extremum of its arc and a fixed point of `R∘P` on the syzygy section. Necessary conditions, not an all-time exclusion. |
