@@ -1,0 +1,10 @@
+args 2 24 1e-26 120 .2 125 capd=731079217a
+  n=500 s=20.97583 |Z|=4.6681755 e=-2.1311315 width=0
+  n=1000 s=96.323486 |Z|=11.018027 e=-2.1310836 width=0
+  n=1500 s=140.90063 |Z|=0.23439778 e=-1.728546 width=0
+  n=2000 s=141.92424 |Z|=0.14935947 e=4.9426828 width=0
+  switch: n=2000 s=141.92424 width=0
+leg 1 min squared distance to body 1 >= 0.0011651346
+  escape: n=2149 s=4.4960938 |Z|=1.2343873 pair energy=-7.3821781 delta>=0.35441326 slack in (E)>=0.019957582 width=0
+leg 2 min squared distance to body 2 >= 0.042777797
+PASS m=2: (2,3) collides before the change of pair, or (1,3) collides after it, or body 2 (mass A) escapes
