@@ -97,7 +97,9 @@ squared distances are algebraically independent functions of time: no nonzero po
 any degree holds along the orbit.
 
 **Status: computer-assisted proof by GPT-6.3 Astra, given in full in `data/arithmetic_shadows/astra_review.md`,
-item 6. Claude read it and reran its certificate but has not checked every step. No other review.**
+item 6. Claude reran its interval certificate and checked the argument for the squared distances step by step,
+including the program's formulas, and found no error. The review's further claim about pairs of coordinates was not
+checked. No human review.**
 
 Outline. Continue the release to imaginary time, where gravity is repulsive and the bodies fly
 apart (compare `COMPLEX_TIME.md`, found separately). There positions grow like As+B log s+C. Keeping

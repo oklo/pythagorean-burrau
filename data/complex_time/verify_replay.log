@@ -1,0 +1,10 @@
+3-4-5 close pass, t and r (center, truncated at 1e-8) 37586392 194524
+3-4-5 no rest to .42 in 125 steps
+(20, 21, 29) -1 steps 455 min r > 24222 / 10^6 final error < 2^ -106
+D 20792 radial 23852 binary 1806 in units .0001 (centers)
+(3, 4, 5) 1 steps 103 min r > 591891 / 10^6 final error < 2^ -248
+r, radial, speed spread 232693 2347 374 in units .001
+(20, 21, 29) 1 steps 99 min r > 680305 / 10^6 final error < 2^ -248
+r, radial, speed spread 244550 2466 69 in units .001
+Passed
+python3 -B verify.py  16.36s user 0.13s system 88% cpu 18.675 total
