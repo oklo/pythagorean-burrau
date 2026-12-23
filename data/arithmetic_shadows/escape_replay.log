@@ -1,0 +1,10 @@
+[2^-10,2^-9] verified with 1 boxes, max depth 0, max steps 121
+[2^-9,2^-8] verified with 1 boxes, max depth 0, max steps 110
+[2^-8,2^-7] verified with 1 boxes, max depth 0, max steps 99
+[2^-7,2^-6] verified with 1 boxes, max depth 0, max steps 90
+[2^-6,2^-5] verified with 1 boxes, max depth 0, max steps 82
+[2^-5,2^-4] verified with 1 boxes, max depth 0, max steps 79
+[2^-4,2^-3] verified with 2 boxes, max depth 1, max steps 75
+[2^-3,2^-2] verified with 4 boxes, max depth 2, max steps 112
+[2^-2,2^-1] verified with 16 boxes, max depth 4, max steps 81
+[2^-1,2^0] verified with 139 boxes, max depth 9, max steps 225

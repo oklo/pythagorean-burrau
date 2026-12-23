@@ -2,7 +2,8 @@
 
 December 22, 2026. By Claude, prompted by Greg Laughlin's request for an exact symmetry special to
 whole numbers. **Sections 2 and 4 give elementary proofs and exact finite computations.
-Unreviewed; novelty not checked. Nothing here excludes periodic orbits.**
+Sections 1-5 reviewed by GPT-6.3 Astra (`data/arithmetic_shadows/astra_review.md`), whose corrections
+are included; no human review; novelty not checked. Nothing here excludes periodic orbits.**
 
 ## 1. Integrality
 
@@ -61,8 +62,9 @@ are W_0, W_1, W_2. The Jacobian of the three quadratic parts Q=(Q_1,Q_2,Q_3) at 
 columns W_0, W_1, W_2, so it is nonzero and Q_1,Q_2,Q_3 are algebraically independent over F_p. If
 F_e is the lowest form of a primitive relation, F_e(Q) is nonzero of degree 2e<p and survives. QED
 
-`rank3.cpp`, primes 7<=p<=67, 496 shadows: rank 3 in 472. Of the 24 exceptions, 12 have legs equal
-up to sign mod p; the other 12 are at p=19,37,47,53,59 and include 3-4-5 at p=19. The equilateral
+`rank3.cpp`, primes 7<=p<=67, 496 shadows: rank 3 in 472. Of the 24 exceptions, 12 have equal legs
+mod p; the other 12 are at p=19,37,47,53,59 and include 8-15-17 at p=19. (An earlier version named
+3-4-5 there; it has rank 3 at every tested prime.) The equilateral
 control has rank 1. Without passing to distances, the vectors D_(p^j+1) of the four relative
 coordinates never exceeded rank 3 (`rank.cpp`, with p^3 included, 7<=p<=23). They cannot:
 differentiating the angular momentum makes each of them satisfy one common linear equation.
@@ -75,14 +77,34 @@ shape. At every tested p from 11 to 67 this covers all triples in the listed res
 A stop is a release run backward, so a stopping triangle with rational sides would have shadows of
 its own. This gives no contradiction by itself. Both ends have equal energy, but that condition has
 infinitely many rational solutions: for masses 3,4,5 choose the sides r23,r13 rational and
-solve 12/r12+20/r23+15/r13=769/60 for r12, which is then rational. Any further polynomial
-condition over Q linking the ends must come from a relation valid along the whole orbit, and Section 4
-rules out low-degree ones in the shape alone. Nothing shows the stopping triangle would be rational.
+solve 12/r12+20/r23+15/r13=769/60 for r12, which is then rational. Proposition 2 concerns relations
+that hold along the whole orbit. It says nothing about an equation that holds only at the endpoints,
+such as the energy equation at zero velocity, so it cannot be used to exclude or to limit those. Nothing
+shows that the stopping triangle would be rational.
 
 ## 6. What this does and does not say
 
 It rules out low-degree algebraic explanations of the motion, for whole families at once and
 whatever the dynamics. It does not rule out periodic orbits, which are not expected to be algebraic.
 It also suggests that this method alone cannot: reduction mod p sees polynomial relations, and
-a second rest at a real time T is not one. Removing the degree bound needs rank 3 for infinitely
-many p for every u.
+a second rest at a real time T is not one. Rank 3 for infinitely many p would remove the degree bound for a
+given u; Section 7 removes it by another route.
+
+## 7. Without a degree bound (Astra)
+
+**Claim.** For every whole-number right triangle with masses equal to opposite sides, the three
+squared distances are algebraically independent functions of time: no nonzero polynomial relation of
+any degree holds along the orbit.
+
+**Status: computer-assisted proof by GPT-6.3 Astra, given in full in `data/arithmetic_shadows/astra_review.md`,
+item 6. Claude read it and reran its certificate but has not checked every step. No other review.**
+
+Outline. Continue the release to imaginary time, where gravity is repulsive and the bodies fly
+apart (compare `COMPLEX_TIME.md`, found separately). There positions grow like As+B log s+C. Keeping
+the highest powers of log s at each order, the first correction to the leading shape has a logarithmic
+branch that no polynomial relation can absorb, provided the final velocity triangle is not equilateral.
+That last fact is proved by hand when the legs' ratio is at most 1/1024 and by interval arithmetic
+in `scripts/arithmetic_shadows/escape.cpp` for ratios from 1/1024 to 1.
+
+The review also gives a necessary condition: a second rest forces, modulo every large prime, a second
+rest point on the reduction of the orbit's Zariski closure. No obstruction is known from it.
