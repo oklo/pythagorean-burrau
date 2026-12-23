@@ -1,0 +1,47 @@
+  p=7 u=2 ranks 122 (legs equal up to sign mod p)
+  p=7 u=3 ranks 111 (legs equal up to sign mod p)
+p=7 right triangles 4: rank 3 for 2, rank 2 for 1, rank 1 for 1
+p=11 right triangles 8: rank 3 for 8, rank 2 for 0, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+p=13 right triangles 8: rank 3 for 8, rank 2 for 0, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+  p=17 u=5 ranks 122 (legs equal up to sign mod p)
+  p=17 u=10 ranks 122 (legs equal up to sign mod p)
+p=17 right triangles 12: rank 3 for 10, rank 2 for 2, rank 1 for 0
+  p=19 u=2 ranks 122
+  p=19 u=5 ranks 122
+  p=19 u=6 ranks 122
+  p=19 u=12 ranks 122
+p=19 right triangles 16: rank 3 for 12, rank 2 for 4, rank 1 for 0
+  p=23 u=4 ranks 122 (legs equal up to sign mod p)
+  p=23 u=17 ranks 122 (legs equal up to sign mod p)
+p=23 right triangles 20: rank 3 for 18, rank 2 for 2, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+p=29 right triangles 24: rank 3 for 24, rank 2 for 0, rank 1 for 0
+  p=31 u=7 ranks 122 (legs equal up to sign mod p)
+  p=31 u=22 ranks 122 (legs equal up to sign mod p)
+p=31 right triangles 28: rank 3 for 26, rank 2 for 2, rank 1 for 0
+  p=37 u=13 ranks 122
+  p=37 u=15 ranks 122
+p=37 right triangles 32: rank 3 for 30, rank 2 for 2, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+  p=41 u=16 ranks 122 (legs equal up to sign mod p)
+  p=41 u=23 ranks 122 (legs equal up to sign mod p)
+p=41 right triangles 36: rank 3 for 34, rank 2 for 2, rank 1 for 0
+p=43 right triangles 40: rank 3 for 40, rank 2 for 0, rank 1 for 0
+  p=47 u=6 ranks 122 (legs equal up to sign mod p)
+  p=47 u=21 ranks 122
+  p=47 u=29 ranks 122
+  p=47 u=39 ranks 122 (legs equal up to sign mod p)
+p=47 right triangles 44: rank 3 for 40, rank 2 for 4, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+  p=53 u=13 ranks 122
+  p=53 u=37 ranks 122
+p=53 right triangles 48: rank 3 for 46, rank 2 for 2, rank 1 for 0
+  p=59 u=8 ranks 122
+  p=59 u=32 ranks 122
+p=59 right triangles 56: rank 3 for 54, rank 2 for 2, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+p=61 right triangles 56: rank 3 for 56, rank 2 for 0, rank 1 for 0
+  control equilateral rank 1 (algebraic curve: expect 1)
+p=67 right triangles 64: rank 3 for 64, rank 2 for 0, rank 1 for 0
