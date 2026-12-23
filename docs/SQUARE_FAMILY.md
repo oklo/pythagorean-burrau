@@ -1,34 +1,55 @@
-# An explicit family with only finitely many possible exceptions
+# Explicit families with only finitely many possible exceptions
 
-December 22, 2026. **PROVED BY COMPUTER-ASSISTED ARGUMENT; two AI reviews, no human review.**
+December 22, 2026. **PROVED BY COMPUTER-ASSISTED ARGUMENT; no human review.** Three AI
+reviews found no fatal error; see Section 6.
 By Claude, with repairs by GPT-6.3 Astra. It imports the incoming-tail theorem of
 `INCOMING_TAIL.md`, with the repairs in Section 2a, and `ESCAPE_CRITERIA.md`.
 
-**Theorem.** There is an m0 such that for every integer m>=m0 not divisible by 8, the
-Pythagorean three-body problem for the primitive triple
+**Theorem.** Fix an integer l. For every sufficiently large integer m, put a=2m^2+l. The
+Pythagorean three-body problem for the triple
 
-    (4m^4-1, 4m^2, 4m^4+1)
+    (a^2-1, 2a, a^2+1)
 
-is not periodic in the classical sense: it has a collision or a body escapes.
+(halved when a is odd) is not periodic in the classical sense: it has a collision or a body
+escapes. For l=0 this is the family (4m^4-1, 4m^2, 4m^4+1), with no congruence condition on m.
 
-m0 is not computed. For 8|m the argument is incomplete (Section 5). Compare
-`EXPLICIT_SKINNY_FAMILY.md`, which proves positive lower density in (4n^2-1,4n,4n^2+1)
-without saying which n. That note treats n=d m^2 only for nonsquare d.
+**Uniform form.** There are delta>0 and m0 such that the conclusion holds for all m>=m0 and all
+integers l with l^2<=delta m. These a number at least a constant times X^(3/4) among a<=X.
+
+The thresholds and delta are not computed. Compare `EXPLICIT_SKINNY_FAMILY.md`, which proves
+positive lower density in (4n^2-1,4n,4n^2+1) without saying which n.
 
 ## 1. Arithmetic
 
-Take n=m^2 in the exact clock F(n)=Phi_ref(B_n)/(2 pi) of `EXPLICIT_SKINNY_FAMILY.md`, (4):
+Halving a triple rescales lengths and masses together and does not affect periodicity. With
+n=a/2, possibly a half-integer, the short side over the hypotenuse is B=4n/(4n^2+1), and the
+exact clock F(n)=Phi_ref(B)/(2 pi) of `EXPLICIT_SKINNY_FAMILY.md`, (3), holds for all large real n
+and expands as
 
-    F(m^2) = m^3/2 - m/8 + O(1/m).
+    F(n) = n^(3/2)/2 - n^(1/2)/8 + O(n^(-1/2)).
 
-Modulo 1, m^3/2-m/8 depends only on m mod 8:
+Put n=m^2+l/2. Expanding,
+
+    F = J/8 + (3l^2-2l-3)/(64m) + O((1+|l|^3)/m^3),   J = 4m^3+(3l-1)m,   |l|<=m.
+
+As m^3-m is even, J = 3(l+1)m mod 8. Call this residue j; it depends only on m mod 8. For fixed l,
+F-j/8 -> 0 modulo 1. For l=0:
 
 | m mod 8 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| j/8 | 0 | 3/8 | 3/4 | 1/8 | 1/2 | 7/8 | 1/4 | 5/8 |
+| j mod 8 | 0 | 3 | 6 | 1 | 4 | 7 | 2 | 5 |
 
-So along each residue class Phi_ref converges to 2 pi j/8: one orbit of the restricted
-problem per class, with no equidistribution needed.
+So along each residue class Phi_ref converges to 2 pi j/8. The same eight orbits of the
+restricted problem serve every l, with no equidistribution needed. All eight escape without
+light-body collision (Sections 4 and 5), and Section 2 then gives the theorem.
+
+For the uniform form, escape with H>0 at a finite time is an open condition on the intercept,
+since the orbit depends continuously on it (Section 2a). So there is eta>0 such that every
+intercept within eta of some 2 pi j/8 gives a regular escaping orbit. Choose delta with
+2 pi*3 delta/64<eta/2. If the claim failed for arbitrarily large m, a subsequence of the
+failures would have intercepts converging on the circle to a point within eta of some 2 pi j/8.
+Section 2 uses only a sequence with B->0 and a convergent intercept, wherever the limit lies, so
+it applies to that subsequence and gives a contradiction.
 
 ## 2. Transfer
 
@@ -144,12 +165,75 @@ All of these escape on the first pass, as predicted. This does not locate m0. Cl
 j=1,2,3 pass several times and are far more sensitive: at m=46 (j=2) the double-precision run
 makes an extra turn before escaping, so that class has not reached its limit there.
 
-## 5. The class 8|m
+## 5. The intercept 0
 
-The orbit with chi=0 starts from the symmetric phase. In 30-digit arithmetic it stays
-bound for more than 30 turns, and a phase change of 1e-9 alters its later course.
-The program correctly refuses to certify it. An earlier double-precision run that seemed
-to show escape after five turns was wrong. Its fate is undecided.
+This orbit needs a far more accurate start: it makes 38 turns before escaping. Write
+eps=y^(-1/2), v=-dy/dtheta=eps V, Lambda=s+sin s, rho=r^2/4 and Phi=(1+rho eps^4)^(-3/2).
+On the incoming orbit d eps/dtheta=(1/2)eps^3 v, so with
+
+    D = 4 d/dLambda + (1/2) eps^4 V d/deps,
+    D(eps V) = 2 eps^4 Phi,   D(Theta) = 1,   Theta = -eps^(-3)/3 + T.
+
+Expand V=2+sum V_k eps^k and T=sum_{k>=1} T_k eps^k. At each order this gives
+4 dV_k/dLambda=[2Phi-(1/2)V(V+eps V_eps)]_(k-3), and a similar equation for T_k. The zero-mean
+condition three orders later fixes the mean of V_k through a factor k+2, and of T_k through a
+factor k. As dLambda=(1+cos s)ds, every coefficient is a trigonometric polynomial in s with
+rational coefficients. T_0=0 is the statement that the intercept is exact.
+`phase0_series.py` computes them in exact arithmetic. T_1=5/128 and the mean of T_5 is
+-57/81920, agreeing with Section 3.
+
+**Error bound.** Truncate V at order N and T at N-3. Let delta=v-v_app along the true orbit.
+Because eps' uses the true v,
+
+    delta' = -R - (1/2)eps^3 (dv_app/deps) delta,
+
+where R is the residual of v_app. The program checks dv_app/deps>0, so the last term is
+damping. Both v and v_app tend to 0 at -infinity, hence |delta| is at most the integral of
+|R| over the past. Likewise tau=theta-Theta_app tends to 0 and
+
+    tau' = -R_T - (1/2)eps^3 delta (eps^(-4)+dT_app/deps).
+
+By construction the orders up to N-3 cancel identically, so R and R_T are explicit finite
+polynomials plus one Taylor remainder of Phi, bounded by sums of absolute coefficients.
+For y>=40, v>=1.99 eps gives dtheta<=(200/199)eps^(-4) d eps, and the integrals are elementary.
+`phase0_enclose.py` evaluates them with rationals and directed integer arithmetic. It then
+encloses y at a pair apocentre, where s=0 exactly and Theta=pi k/2, by sign tests of the
+strictly decreasing function Theta_app(.,0) plus or minus the bound on tau. This needs the true
+apocentre to lie in the domain y>=r^2, r=floor(sqrt(YAPPROX-1)), of the bounds. It does: v<=2 eps
+gives theta(r^2)>=-r^3/3, and the program checks -r^3/3>pi k/2.
+
+With N=72 near y=160 the box is 9e-56 wide in y and 3e-58 in v. As an unproved check,
+the N=72 box near y=400 was integrated to y=159.88. It landed inside the box computed there,
+within 1e-5 of its half-width.
+
+**Certificates.** From these boxes the orbit has positive distance from the heavy bodies and
+escapes, after 39 crossings and 38 turns:
+
+| Program | start y | N | outward H | min distance squared |
+| --- | --- | --- | --- | --- |
+| CAPD, `phase0_mp.cpp` | see logs | see logs | 1.2831 at z=-2.068 | at least 0.0142 |
+| Python, `independent_verify_phase0.py` | 159.88 | 72 | 1.28256 at z=-2.051 | at least 0.01490 |
+| Python, `independent_verify_phase0.py` | 199.95 | 56 | 1.28105 at z=-2.010 | at least 0.01490 |
+
+The energies are rounded and vary with the endpoint. The two programs share the starting boxes
+but no integration code. The crossing and turn counts are proved by the Python program; the C++
+program only indicates them, and escape does not need them. Settings:
+
+| Log | `phase0_enclose.py` arguments (N, trial y) | integrator settings after the box |
+| --- | --- | --- |
+| `phase0_capd_1.log` | 72 160 | 260 1e-50 40 5000 |
+| `phase0_capd_2.log` | 56 200 | 200 1e-40 32 6000 |
+| `phase0_capd_3.log` | 40 160 | 160 1e-32 28 5000 |
+| `phase0_python_1.log` | 72 160 | 34 |
+| `phase0_python_2.log` | 56 200 | 40 |
+
+Astra wrote `phase0_start_independent.py`, which rederives the series in another basis at order 96.
+Its boxes lie strictly inside those above. An earlier statement that
+this orbit was undecided came from runs stopped after about 30 turns.
+
+**Finite m.** With `full_three_body_a.c` (ordinary numerics), ten triples with 20<=m<=23 and
+l=-3,-2,1,2,3 in the single-pass classes j=4,6,5 all escape on the first pass, with energies
+approaching the limits. Intercept 0 has no finite-m check; its threshold is probably enormous.
 
 ## 6. Record
 
@@ -167,3 +251,7 @@ to show escape after five turns was wrong. Its fate is undecided.
   standard-library Python, `scripts/square_family/independent_verify.py`. That program certifies
   all seven escapes without CAPD, including the pass and turn counts, which the C++ program
   only indicates. Claude reran it with the same outcome. Astra did not rebuild the CAPD program.
+- Review 3 (GPT-6.3 Astra, xhigh, same day, isolated copy): Section 5, general l and the uniform
+  form. No fatal error. One gap in the new argument, the domain check in Section 5, now made by
+  the program. It replayed both Python certificates and built its own starting boxes. It did not
+  rebuild CAPD, and no threshold was computed.

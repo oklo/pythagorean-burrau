@@ -1,0 +1,20 @@
+l=-3 m=23 j=6 limit=0.8714 :: tol 1e-13 a=1055 turns ESCAPE H=0.7332
+l=3 m=23 j=4 limit=6.1144 :: tol 1e-13 a=1061 turns ESCAPE H=4.8749
+l=-2 m=20 j=4 limit=6.1144 :: tol 1e-13 a=798 turns ESCAPE H=4.9834
+l=2 m=20 j=4 limit=6.1144 :: tol 1e-13 a=802 turns ESCAPE H=5.4556
+l=1 m=21 j=6 limit=0.8714 :: tol 1e-13 a=883 turns ESCAPE H=0.8554
+l=2 m=21 j=5 limit=1.9025 :: tol 1e-13 a=884 turns ESCAPE H=1.8170
+l=3 m=21 j=4 limit=6.1144 :: tol 1e-13 a=885 turns ESCAPE H=4.7825
+l=-3 m=22 j=4 limit=6.1144 :: tol 1e-13 a=965 turns ESCAPE H=4.3394
+l=-2 m=22 j=6 limit=0.8714 :: tol 1e-13 a=966 turns ESCAPE H=0.7945
+l=1 m=22 j=4 limit=6.1144 :: tol 1e-13 a=969 turns ESCAPE H=5.9698
+965 -3 22 4 6.1144
+1055 -3 23 6 0.8714
+798 -2 20 4 6.1144
+966 -2 22 6 0.8714
+883 1 21 6 0.8714
+969 1 22 4 6.1144
+802 2 20 4 6.1144
+884 2 21 5 1.9025
+885 3 21 4 6.1144
+1061 3 23 4 6.1144
