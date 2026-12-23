@@ -10,6 +10,13 @@ t^4-s^4=a^2 to show that whole-number triangles satisfy this. Astra's shorter en
 the assumption, so **Fermat's theorem is no longer needed**. The first proof of Theorem 2 was also
 incomplete, because it did not say which branch of the solution was meant.
 
+**Prior work (literature check, December 23, 2026).** Theorem 1 is not new in substance. A. V. Belyaev, "On the entire and
+finite valued solutions of the three-body problem", Theoretical and Applied Mechanics 43:2 (2016), 229-253
+(https://mathnet.ru/eng/tam15), states in its abstract that all entire and finite-valued solutions are among those of Euler and
+Lagrange, which is stronger. See also his 2011 paper in Carpathian Math. Publ. 3:2, 18-35. Only a search summary of the abstracts has been read
+so far, not the papers. The proof below was found independently and is short. No source was found for the
+statements about a second rest in Section 3, but the search was brief and Theorem 2 follows easily from Theorem 1.
+
 ## 1. Calm lines
 
 A solution released from rest is even in t with real Taylor coefficients, so x(i tau) is real, and
