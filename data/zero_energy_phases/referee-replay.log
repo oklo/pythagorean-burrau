@@ -1,0 +1,25 @@
++zsh:1> python3 --version
+Python 3.14.6
++zsh:1> c++ --version
+2026-12-25 15:02:37.697 xcodebuild[14165:10728295]  DVTFilePathFSEvents: Failed to start fs event stream.
+2026-12-25 15:02:39.206 xcodebuild[14165:10728293] [MT] DVTDeveloperPaths: Failed to get length of DARWIN_USER_CACHE_DIR from confstr(3), error = Error Domain=NSPOSIXErrorDomain Code=5 "Input/output error". Using NSCachesDirectory instead.
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+Target: arm64-apple-darwin27.3.0
+Thread model: posix
+InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
++zsh:1> shasum -a 256 SUBMISSION.md branches.py window.cpp window.log
+d186526354f0e794f4e1ebaab960a7e093e4a8acac40fbf23aa7ddb5072c3cba  SUBMISSION.md
+4a9a80e8da5229bebc9c49294eeebb65dc205275c6a93153cb3304bd34091e24  branches.py
+355650419ecd058981e10302963eadf3614d1bbc079b70cba65233ed5fd60e3d  window.cpp
+0ae104b5a78634ced46c2fb2b4c56fde10b710447f35a3b2c0d2bcb4d730b292  window.log
++zsh:1> python3 -B branches.py
+1 10.86602540378444 -0.5427037108922197 -0.5425206835945383
+-1 -9.13397459621556 -0.030650344282235058 -0.030407575345418294
+Both branch inequalities certified.
++zsh:1> c++ '-std=c++17' '-ffp-contract=off' -O3 window.cpp -o referee-original
++zsh:1> ./referee-original
++zsh:1> cmp window.log referee-original.log
++zsh:1> grep 'passed\|certified' referee-original.log
+passed 90 of 90, 215 boxes, G 201.001, steps 107733
+passed 65 of 65, 2029 boxes, G 182.393, steps 1095642
+Both closed windows certified.

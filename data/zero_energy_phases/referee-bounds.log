@@ -1,0 +1,62 @@
+binary64 pi endpoints, Python 0x1.921fb54442d18p+1 0x1.921fb54442d1ap+1
+Maclaurin bound 41                         7.22297074053e-30 < 1e-26
+Maclaurin bound 42                         5.40276947989e-31 < 1e-26
+Maclaurin bound 43                         3.94727928071e-32 < 1e-26
+12 quadrupole                              8.90570746528 < 10
+12 tide                                    2.48661747685 < 4
+13 centrifugal + force                     11 < 13
+13 low speed squared                       3.61 < 3.935
+13 high speed squared                      4.085 < 9
+energy potential remainder                 0.354456018519 < 1
+outer energy                               4.83333333333 < 6
+inner energy                               20.1402 < 50
+oscillator forcing                         27.310602 < 40
+14 oscillator deviation                    404 < 800
+14 clock (log >= 1)                        24000 < 100000
+15 remainder                               4.43070023148 < 5
+15 derivative                              15.8239293981 < 16.8
+15 D coefficient                           17.7544487847 < 40
+15 b coefficient                           38786.3498264 < 200000
+angle bound                                556.666666667 < 1000
+16 reciprocal at Q                         1.75438596491 < 10
+17 direct field                            686.899522569 < 100000000
+inverse velocity coefficient               0.0857338820302 < 0.1
+16 E coefficient (sqrt(20)>4)              0.0666666666667 < 0.25
+18 inner energy since hit                  19200050 < 20000000
+18 oscillator bound                        1625697616 < 1e+14
+19 velocity RHS error / b                  1.68312757202e+21 < 1e+26
+19 position RHS error / b                  1.3e+17 < 1e+26
+incoming height .299 at -0 cubed           1.953125 < 1.98529313189
+incoming height .300 at -0 cubed           1.953125 < 1.99859489122
+incoming height .300 at -1 cubed           17.576 < 19.4808950559
+19 initial Lipschitz                       0.230229356211 < 1
+19 final Lipschitz                         2.09794904501 < 4
+exp(1)                                     2.72222222222 < 2.75
+19 upstream error                          2.38036899084e-27 < 1e-25
+19 horizontal / b                          1.54723984405e+43 < 1e+45
+22 transfer                                7.58041598109e-145 < 1e-100
+22 energy loss from d                      5.945313461e-06 < 4e-05
+outgoing integral / b                      24534.5268074 < 100000
+20 Taylor                                  0.50537109375 < 0.51
+20 position                                0.0134142857143 < 0.014
+20 speed                                   0.0747936507937 < 0.08
+20 z radius m=32                           6.37755102041e-07 < 9e-07
+20 v radius squared m=32                   6.05003228088e-16 < 2.5e-15
+20 z radius m=64                           1.64350112697e-07 < 1.7e-07
+20 v radius squared m=64                   1.0353945761e-17 < 1.6e-17
+q shift decimal deficit                    4.52518881741e-23 < 1e-21
+Arithmetic tests. Units below are exact multiples of 10^-18.
+n=1 correct, x=1 instead 721484256611330936 313472017957697823
+odd k 1 floor(10^18 {F}) 357191923257944405 thin enough False
+odd k 3 floor(10^18 {F}) 342192182880149129 thin enough False
+odd k 5 floor(10^18 {F}) 338746997484312095 thin enough False
+odd k 101 floor(10^18 {F}) 333608020121017382 thin enough False
+odd k 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001 floor(10^18 {F}) 333333333333333333 thin enough True
+odd k 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003 floor(10^18 {F}) 333333333333333333 thin enough True
+odd k 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000297 floor(10^18 {F}) 333333333333333333 thin enough True
+H 100 edge count 2 odd short legs 2
+H 225 edge count 4 odd short legs 4
+H 400 edge count 4 odd short legs 4
+H 1024 edge count 7 odd short legs 7
+H 2025 edge count 10 odd short legs 10
+All checks passed.

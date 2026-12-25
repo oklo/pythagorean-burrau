@@ -24,6 +24,7 @@ The [working paper](../paper/main.pdf) is the primary interim product.
 | Thin-triangle windows | Infinitely many open windows and a positive-lower-density subset of `(4n²−1,4n,4n²+1)`, measured by `n`. |
 | Explicit square families (2026-12-22) | For each fixed `l`, all but finitely many `(a²−1,2a,a²+1)` with `a=2m²+l` are nonperiodic ([record](SQUARE_FAMILY.md)). Thresholds are not computed; AI-reviewed only. |
 | Square family without a threshold (2026-12-23) | Every `(4m⁴−1,4m²,4m⁴+1)` with `m≡2,4,5,7 (mod 8)` is nonperiodic ([record](SQUARE_FAMILY_EXPLICIT.md)). This includes (16,63,65), previously listed as unsettled. AI-reviewed only. |
+| Thin-family densities (2026-12-25) | At least 51.5% (lower density) of `(4n²−1,4n,4n²+1)` is nonperiodic, and density one has no period with a bounded number of passages ([record](ZERO_ENERGY_PHASES.md)). Whether almost every zero-energy arrival escapes is open. AI-reviewed only. |
 | Periodic mass–side orbits near 90° (2026-12-22) | Two collision-free periodic orbits proved by interval arithmetic, angles about 92.1236° and 88.8040° ([record](THIN_PAIR_PROOF.md)). Neither triangle is right; no conclusion at 90° follows. |
 | Returning-region results | Uniform first-turn exclusion and local collision/escape structure; not classification of every later return. |
 | Exact collision sampling | Infinitely many *real* collision parameters, not known rational. |

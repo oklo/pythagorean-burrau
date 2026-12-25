@@ -1,0 +1,12 @@
+window [0.4699999,0.545] cells 300 unproved 0 steps 92169 min H 2.906291077
+window [0.545,0.62] cells 300 unproved 0 steps 87043 min H 1.289291158
+window [0.62,0.695] cells 300 unproved 0 steps 84897 min H 0.5114013708
+window [0.695,0.7700000001] cells 300 unproved 0 steps 83625 min H 0.08372887938
+window [0.7700000001,0.845] cells 300 unproved 0 steps 83100 min H 0.02524926441
+window [0.845,0.9200001] cells 300 unproved 0 steps 83704 min H 0.0001164547887
+window [0.2999999,0.3108333334] cells 80 unproved 0 steps 43903 min H 0.0004325785156
+window [0.3108333334,0.3216666667] cells 80 unproved 0 steps 43645 min H 0.0005878808096
+window [0.3216666667,0.3325000001] cells 80 unproved 0 steps 43757 min H 0.04118988955
+window [0.3325000001,0.3433333334] cells 80 unproved 0 steps 44112 min H 0.6166745114
+window [0.3433333334,0.3541666667] cells 80 unproved 0 steps 44639 min H 1.349920426
+window [0.3541666667,0.3650001] cells 95 unproved 0 steps 63502 min H 0.07001201908
