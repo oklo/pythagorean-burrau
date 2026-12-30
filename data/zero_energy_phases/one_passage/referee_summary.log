@@ -1,0 +1,29 @@
+Ranges below summarize rounded displays. Tests in referee_shoot.cpp use the intervals before printing.
+panel 0 interval -4.55855118 -4.55855088 matches submitted endpoints True
+cells 32 plus endpoints, accepted steps 22236
+min pole d^2, min acceleration at possible zeros 0.000291428 17.0833
+join H 2.277542 2.277542
+endpoints X, V [1.184633, 1.1847379, -0.0290139, -0.0287563] [1.2073575, 1.2074594, 0.0259735, 0.0262164]
+X,V,B upper 1.1845597 1.2075302 0.0291898 0.00261724
+min oriented X derivative, min V/X derivative ratio, max transverse/X derivative ratio 60075.5 1.6071233121502841 0.3139887677761201
+panel 1 interval -2.186396495 -2.186396045 matches submitted endpoints True
+cells 2048 plus endpoints, accepted steps 1437050
+min pole d^2, min acceleration at possible zeros 9.22602e-05 9.67518
+join H 1.565572 1.565572
+endpoints X, V [1.1862042, 1.1863248, -0.0261661, -0.0258699] [1.2074529, 1.20757, 0.0253004, 0.02558]
+X,V,B upper 1.1862026 1.2075709 0.02617 0.0014579
+min oriented X derivative, min V/X derivative ratio, max transverse/X derivative ratio 36890.6 1.5664852614153872 0.2874124434544389
+panel 2 interval -0.16295239813 -0.16295239574 matches submitted endpoints True
+cells 2 plus endpoints, accepted steps 1568
+min pole d^2, min acceleration at possible zeros 0.15701 2.37195
+join H -2.672333 -2.672333
+endpoints X, V [1.2069742, 1.2070945, 0.0243192, 0.0246075] [1.1881442, 1.1882693, -0.0213686, -0.0210615]
+X,V,B upper 1.18719 1.2080342 0.0265004 0.00281749
+min oriented X derivative, min V/X derivative ratio, max transverse/X derivative ratio 6411300.0 1.7268560071804078 0.30672513984853234
+panel 3 interval 0.25898721488 0.25898721923 matches submitted endpoints True
+cells 4 plus endpoints, accepted steps 2982
+min pole d^2, min acceleration at possible zeros 0.0123544 6.61473
+join H -1.78733 -1.78733
+endpoints X, V [1.183182, 1.1833047, -0.0316271, -0.0313245] [1.2097178, 1.2098357, 0.0327113, 0.0329921]
+X,V,B upper 1.1827171 1.2102739 0.0338713 0.00235153
+min oriented X derivative, min V/X derivative ratio, max transverse/X derivative ratio 5281300.0 1.9093148247542442 0.3321579505892428

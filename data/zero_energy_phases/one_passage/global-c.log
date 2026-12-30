@@ -1,0 +1,8 @@
+cells 200 at 0 -7.3359375 fails 0 steps 76756
+cells 400 at 0 -6.671875 fails 0 steps 153325
+cells 600 at 0 -6.0078125 fails 0 steps 230672
+cells 800 at 0 -5.53466796875 fails 0 steps 313593
+cells 1000 at 0 -5.20263671875 fails 0 steps 398736
+cells 1200 at 0 -4.87060546875 fails 0 steps 484986
+cells 1400 at 0 -4.67719726563 fails 0 steps 577752
+total 1520 fail 0 dips 0 escape 0 loss 1520 steps 636137

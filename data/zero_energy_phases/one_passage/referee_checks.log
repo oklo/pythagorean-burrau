@@ -1,0 +1,18 @@
+degree 46 tail bounds 2.3958891397637226e-19 1.1260678956889496e-17
+degree 50 tail bounds 6.076395965069716e-21 3.098961942185555e-19
+outgoing frequency derivative in (0.56567,0.56568)
+approximate q, omega, spacing, clock ratio 0.27429188517743175 0.5174087361336877 6.071781232503332 9024.260571916813
+all coarse and gap endpoints agree
+n     1 D      6  Q 0.400000000  eps 0.600000000  triple 0.266666667 0.222222222
+n     2 D     18  Q 0.235294118  eps 0.352941176  triple 0.156862745 0.137254902
+n     5 D     54  Q 0.163522013  eps 0.245283019  triple 0.109014675 0.102026555
+n    10 D    114  Q 0.143455985  eps 0.215183978  triple 0.095637323 0.092273457
+n    50 D    594  Q 0.128570699  eps 0.192856048  triple 0.085713799 0.085060839
+n   100 D   1194  Q 0.126778065  eps 0.190167097  triple 0.084518710 0.084193436
+n   500 D   5994  Q 0.125354455  eps 0.188031683  triple 0.083569637 0.083504774
+n  1000 D  11994  Q 0.125177155  eps 0.187765733  triple 0.083451437 0.083419018
+n 10000 D 119994  Q 0.125017709  eps 0.187526564  triple 0.083345139 0.083341899
+model +/- at 6 points, integer determinant bits 345, rational clearing and shifts passed
+model +/- at 18 points, integer determinant bits 5415, rational clearing and shifts passed
+model +/- at 30 points, integer determinant bits 19812, rational clearing and shifts passed
+primitive triples through 1600 254 both common factors verified

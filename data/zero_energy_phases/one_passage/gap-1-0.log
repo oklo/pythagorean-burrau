@@ -1,0 +1,5 @@
+bracket -2.1863964949999999 -2.186396045
+cells 200 at 0 -2.18994061467 fails 0 steps 105479
+cells 400 at 0 -2.1864395659 fails 0 steps 224153
+cells 600 at 0 -2.18639655108 fails 0 steps 383201
+total 607 fail 0 dips 0 escape 0 loss 607 steps 387843
